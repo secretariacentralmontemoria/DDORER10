@@ -1,0 +1,1 @@
+{ "name": "dpdore", "version": "10.1.0", "private": true, "description": "DPDORE — Sistema de Gestão Operacional", "scripts": { "test": "node tests/run.js" }, "devDependencies": { "jsdom": "^24.1.0" }, "engines": { "node": ">=18" } }

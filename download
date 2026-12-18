@@ -1,4 +1,5 @@
-.DS_Store
-Thumbs.db
-*.log
 node_modules/
+*.log
+# Cópias de segurança e ficheiros de dados contêm informação operacional: nunca para o GitHub
+dpdore-dados*.json
+*.dpdore-backup
