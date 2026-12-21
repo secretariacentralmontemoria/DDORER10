@@ -1,1 +1,3 @@
-{ "name": "dpdore", "version": "10.1.0", "private": true, "description": "DPDORE — Sistema de Gestão Operacional", "scripts": { "test": "node tests/run.js" }, "devDependencies": { "jsdom": "^24.1.0" }, "engines": { "node": ">=18" } }
+{ "name": "dpdore", "version": "10.2.0", "private": true, "description": "DPDORE — Sistema de Gestão Operacional (versão sem dados)",
+  "scripts": { "test": "node tests/privacidade.js && node tests/run.js", "privacidade": "node tests/privacidade.js" },
+  "devDependencies": { "jsdom": "^24.1.0" }, "engines": { "node": ">=18" } }
